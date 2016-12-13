@@ -8,8 +8,5 @@
 | 6. Possible solutions           | 1 weeks       |   Third weeks |
 | 7. Design of the prototype      | 1 weeks       | 
 | 8. Review of the design for changes and improvements | 1 weeks       |
-| 9. Acquisition of materials and manufacturing | 1 weeks | Subject to changes, to the possibility of acquiring |
-| 10. Assembly of the prototype   |  1 weeks       |
-| 12. Preparation of the report |  1 weeks       |
-| 11. Demonstration plan |  1 weeks       | 
+| 9
 | Total duration of the project: |  8 weeks      |
